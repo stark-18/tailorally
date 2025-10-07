@@ -1,8 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f5f6fa; /* app page background close to mock */
+  --foreground: #1f2937; /* gray-800 */
+  /* TailorAlly theme */
+  --ta-purple: #7c3aed; /* primary */
+  --ta-purple-dark: #6d28d9;
+  --ta-purple-light: #f3e8ff;
+  --ta-accent: #a78bfa; /* secondary accent */
+  --ta-border: #e5e7eb; /* gray-200 */
+  --ta-card: #ffffff;
 }
 
 @theme inline {
@@ -23,4 +30,57 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TailorAlly utilities - scoped, minimal and reusable */
+.ta-card {
+  background: var(--ta-card);
+  border: 1px solid var(--ta-border);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+
+.ta-pill {
+  border-radius: 9999px;
+}
+
+.ta-tab {
+  background: #f3f4f6; /* gray-100 */
+  color: #374151; /* gray-700 */
+  border-radius: 9999px;
+  padding: 6px 14px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border: 1px solid var(--ta-border);
+}
+
+.ta-tab-active {
+  background: var(--ta-purple);
+  color: #ffffff;
+  border-color: var(--ta-purple);
+}
+
+.ta-btn-primary {
+  background: linear-gradient(90deg, var(--ta-purple) 0%, var(--ta-purple-dark) 100%);
+  color: #ffffff;
+  border-radius: 9999px;
+}
+
+.ta-btn-primary:hover {
+  filter: brightness(0.98);
+}
+
+.ta-badge-online {
+  background: #ecfdf5; /* emerald-50 */
+  color: #059669; /* emerald-600 */
+  border-radius: 9999px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.ta-section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
 }
