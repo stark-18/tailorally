@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 
 interface NotificationPopupProps {
   isOpen: boolean;
@@ -43,7 +43,7 @@ const NotificationPopup = ({ isOpen, onClose }: NotificationPopupProps) => {
           </svg>
         </div>
         <p className="text-gray-600 mb-1">No notifications yet</p>
-        <p className="text-gray-400 text-sm">We'll notify you when something arrives</p>
+        <p className="text-gray-400 text-sm">We&apos;ll notify you when something arrives</p>
       </div>
     </div>
   );
